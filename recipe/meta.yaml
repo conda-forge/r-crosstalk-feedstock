@@ -3,7 +3,7 @@
 
 package:
   name: r-crosstalk
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 804def71ea7508cada0eec7aa6d35b487db17a8f9e38dca34fffc236691e36fc
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
